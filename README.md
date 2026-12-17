@@ -1,6 +1,6 @@
 <h1 align="center">👋 Hi, I’m Deni Suryadi and I'm a Fullstack Web Developer, from Indonesia</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00BFFF&width=435&lines=Full+Stack+Web+Developer;Passionate+about+scalable+web+apps;Stock+and+Crypto+Investor" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00BFFF&width=480&lines=Full+Stack+Web+Developer;AI+Agent+%26+Automation+Builder;Stock+and+Crypto+Investor" alt="Typing SVG" />
 </p>
 
 ###
@@ -15,10 +15,18 @@
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="30" width="42" alt="typescript logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" width="42" alt="javascript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" width="42" alt="python logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" width="42" alt="php logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" width="42" alt="nodejs logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" width="42" alt="nextjs logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" width="42" alt="react logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" height="30" width="42" alt="html5 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" height="30" width="42" alt="css3 logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="30" width="42" alt="laravel logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" width="42" alt="mysql logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" width="42" alt="postgresql logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" width="42" alt="docker logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="30" width="42" alt="nginx logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" height="30" width="42" alt="ubuntu logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" width="42" alt="git logo"  />
 </div>
 
 ###
@@ -40,28 +48,38 @@
 ---
 
 ### 🌟 About Me
+I’m an adaptive **Full Stack Web Developer** with **5+ years** of experience across front-end and back-end, specializing in **AI Agent architecture** and **system automation**. I design and run LLM-based agents (Claude, Gemini) integrated with Telegram and WhatsApp to streamline real business workflows.
 
-I’m a **Full Stack Web Developer** passionate about building modern, interactive, and scalable web applications.
-
-- 🔥 Frontend: HTML, CSS, JavaScript, React.js, Vue.js, Next.js, Bootstrap, jQuery
-- 💾 Backend: Node.js, Express.js, PHP (Laravel, CodeIgniter), Go
-- 🗄️ Databases: MySQL, PostgreSQL
-- 🔗 Other: RESTful API integration, Git/GitHub, Data Visualization, Machine Learning basics
+- 🔥 **Frontend:** React.js, Next.js, Vue.js, HTML, CSS, Bootstrap
+- 💾 **Backend:** Node.js, Express.js, PHP (Laravel, CodeIgniter), Python, Go
+- 🤖 **AI & Agents:** OpenClaw, Hermes, n8n, LLM APIs (Claude, Gemini), Multi-Agent Orchestration
+- 💬 **Bots & Automation:** Telegram Bot API, WhatsApp Bot, Cron Automation, Railway
+- 🗄️ **Databases:** MySQL, PostgreSQL, SQLite, Oracle
+- ⚙️ **DevOps:** Docker, Coolify, VPS Management (Ubuntu), Nginx, SSH, Git
 
 ---
 
-### 🚀 Currently Working On
+### 🏆 Highlights
+- 🤖 Built production multi-agent AI systems that **cut user response time by 70%**
+- 💬 Telegram & WhatsApp bots automating **up to 80%** of routine customer inquiries
+- ⚡ 30+ RESTful APIs with **40% lower data latency** and **25% faster queries**
+- 🛡️ VPS infrastructure at **99.9% uptime** (Coolify, Docker, server hardening)
 
-- 📊 **Data Analyst** at PT Indosat, Tbk (2017 – 2019)
-- 💻 IT Development at PT Bintang Dagang International (2020-2021)
-- 💻 Full Stack Web Developer at PT Majapahit Nusantara (2021)
-- 💻 Full Stack Web Developer at PT Tokopandai Nusantara (2021 – Present)
-- 🔧 Freelancer Web Developer (Jan 2023 – Present)
+---
+
+### 💼 Experience
+- 💻 **Full Stack Web Developer** · PT Toko Pandai Nusantara (Dec 2021 – Present)
+- 🔧 **Freelance Web Developer** (Jan 2023 – Present)
+- 💻 **Full Stack Web Developer** · PT Majapahit Nusantara (Apr 2021 – Dec 2021)
+- 💻 **IT Developer** · PT Bintang Dagang International (Mar 2020 – Mar 2021)
+- 📊 **Data Analyst** · PT Indosat Tbk (2017 – 2019)
+
+🎓 Bachelor of Computer Science, Pakuan University, Bogor
 
 ---
 
 ### 🤝 Let’s Collaborate On
-
+- AI agents & chatbot automation (Telegram, WhatsApp)
 - Web app development (frontend/backend)
 - API integrations & custom solutions
 - Creative digital portfolios & landing pages
@@ -69,9 +87,9 @@ I’m a **Full Stack Web Developer** passionate about building modern, interacti
 ---
 
 ### 📫 Reach Me
-
 - ✉️ Email: [deni.w4f@gmail.com](mailto:deni.w4f@gmail.com)
 - 📱 WhatsApp: +62 855-160-7171
 - 🌐 Portfolio: [pojokdeveloper.com](https://pojokdeveloper.com)
+- 📍 Bogor, Indonesia
 
 ---
