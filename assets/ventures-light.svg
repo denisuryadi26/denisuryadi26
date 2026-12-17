@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-label="Ventures founded and co-founded by Deni Suryadi">
+  <!-- Card 1: Pojok Developer -->
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="280" height="195" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="0.5" y="0.5" width="280" height="3" rx="1.5" fill="#0284c7"/>
+    <rect x="20" y="20" width="74" height="22" rx="11" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="0.9"/>
+    <text x="57" y="34.5" text-anchor="middle" fill="#0369a1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.6">FOUNDER</text>
+    <text x="20" y="70" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800">Pojok Developer</text>
+    <text x="20" y="91" fill="#0284c7" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">pojokdeveloper.web.id</text>
+    <text x="20" y="120" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Web &amp; AI engineering studio.</text>
+    <text x="20" y="139" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Custom SaaS, scalable APIs, and</text>
+    <text x="20" y="158" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">tailored business automation.</text>
+  </g>
+
+  <!-- Card 2: Ritelmologi -->
+  <g transform="translate(300, 0)">
+    <rect x="0.5" y="0.5" width="280" height="195" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="0.5" y="0.5" width="280" height="3" rx="1.5" fill="#0284c7"/>
+    <rect x="20" y="20" width="74" height="22" rx="11" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="0.9"/>
+    <text x="57" y="34.5" text-anchor="middle" fill="#0369a1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.6">FOUNDER</text>
+    <text x="20" y="70" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800">Ritelmologi</text>
+    <text x="20" y="91" fill="#0284c7" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">ritelmologi.id</text>
+    <text x="20" y="120" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Platform analisa saham Indonesia.</text>
+    <text x="20" y="139" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Fundamental, teknikal, &amp; data</text>
+    <text x="20" y="158" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">bandarmologi untuk investor ritel.</text>
+  </g>
+
+  <!-- Card 3: JillyWosy -->
+  <g transform="translate(600, 0)">
+    <rect x="0.5" y="0.5" width="280" height="195" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="0.5" y="0.5" width="280" height="3" rx="1.5" fill="#0284c7"/>
+    <rect x="20" y="20" width="96" height="22" rx="11" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="0.9"/>
+    <text x="68" y="34.5" text-anchor="middle" fill="#0369a1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.6">CO-FOUNDER</text>
+    <text x="20" y="70" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800">JillyWosy</text>
+    <text x="20" y="91" fill="#0284c7" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">jillywosy.com</text>
+    <text x="20" y="120" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Kelas AI Agent &amp; ekosistem</text>
+    <text x="20" y="139" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">multi-agent 24/7 untuk CS, sales,</text>
+    <text x="20" y="158" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">konten, &amp; automasi trading.</text>
+  </g>
+</svg>

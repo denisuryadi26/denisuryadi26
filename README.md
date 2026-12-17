@@ -1,96 +1,151 @@
-<h1 align="center">👋 Hi, I’m Deni Suryadi and I'm a Fullstack Web Developer, from Indonesia</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00BFFF&width=480&lines=Full+Stack+Web+Developer;AI+Agent+%26+Automation+Builder;Stock+and+Crypto+Investor" alt="Typing SVG" />
-</p>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats-jet-theta-70.vercel.app/api?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=apprentice&locale=en&hide_border=false&username=denisuryadi26" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats-jet-theta-70.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=apprentice&hide_border=false&username=denisuryadi26" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="30" width="42" alt="typescript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" width="42" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" width="42" alt="python logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" width="42" alt="php logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" width="42" alt="nodejs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" width="42" alt="nextjs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" width="42" alt="react logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="30" width="42" alt="laravel logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" width="42" alt="mysql logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" width="42" alt="postgresql logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" width="42" alt="docker logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="30" width="42" alt="nginx logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" height="30" width="42" alt="ubuntu logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" width="42" alt="git logo"  />
-</div>
-
-###
-
----
-
-<p align="center">
-  <a href="https://github.com/denisuryadi26">
-    <img src="https://img.shields.io/github/followers/denisuryadi26?label=Follow&style=social" alt="GitHub followers">
-  </a>
-  <a href="https://www.linkedin.com/in/denisuryadi26/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" alt="LinkedIn">
-  </a>
-  <a href="mailto:deni.w4f@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail" alt="Email">
+  <a href="https://pojokdeveloper.web.id/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+      <img src="assets/hero-light.svg" alt="Deni Suryadi — Full-Stack Engineer & AI Agent Architect" width="880" />
+    </picture>
   </a>
 </p>
 
----
+<br />
 
-### 🌟 About Me
-I’m an adaptive **Full Stack Web Developer** with **5+ years** of experience across front-end and back-end, specializing in **AI Agent architecture** and **system automation**. I design and run LLM-based agents (Claude, Gemini) integrated with Telegram and WhatsApp to streamline real business workflows.
+Full-Stack Web Developer & AI Agent Architect based in Bogor, Indonesia.  
+5+ years shipping web applications, scalable APIs, and data systems — now focused on autonomous multi-agent workforces and stock market intelligence platforms.
 
-- 🔥 **Frontend:** React.js, Next.js, Vue.js, HTML, CSS, Bootstrap
-- 💾 **Backend:** Node.js, Express.js, PHP (Laravel, CodeIgniter), Python, Go
-- 🤖 **AI & Agents:** [Seira](https://seira.bot), OpenClaw, Hermes, n8n, LLM APIs (Claude, Gemini), Multi-Agent Orchestration
-- 💬 **Bots & Automation:** Telegram Bot API, WhatsApp Bot, Cron Automation, Railway
-- 🗄️ **Databases:** MySQL, PostgreSQL, SQLite, Oracle
-- ⚙️ **DevOps:** Docker, Coolify, VPS Management (Ubuntu), Nginx, SSH, Git
+<table>
+  <tr>
+    <td><strong>Founder</strong></td>
+    <td><a href="https://pojokdeveloper.web.id">pojokdeveloper.web.id</a> · <a href="https://ritelmologi.id">ritelmologi.id</a> <em>(Platform Analisa Saham)</em></td>
+  </tr>
+  <tr>
+    <td><strong>Co-Founder</strong></td>
+    <td><a href="https://jillywosy.com">jillywosy.com</a> <em>(Kelas AI Agent)</em></td>
+  </tr>
+  <tr>
+    <td><strong>Day Role</strong></td>
+    <td>Full Stack Web Developer · PT Toko Pandai Nusantara</td>
+  </tr>
+</table>
 
----
+<p>
+  <a href="https://pojokdeveloper.web.id">pojokdeveloper.web.id</a> ·
+  <a href="https://ritelmologi.id">ritelmologi.id</a> ·
+  <a href="https://jillywosy.com">jillywosy.com</a> ·
+  <a href="https://www.linkedin.com/in/denisuryadi26/">LinkedIn</a> ·
+  <a href="https://www.threads.com/@denisuryadi26">Threads</a> ·
+  <a href="https://www.instagram.com/ritelmologi/">IG Ritelmologi</a> ·
+  <a href="https://www.threads.com/@ritelmologi">Threads Ritelmologi</a>
+</p>
 
-### 🏆 Highlights
-- 🤖 Built production multi-agent AI systems that **cut user response time by 70%**
-- 💬 Telegram & WhatsApp bots automating **up to 80%** of routine customer inquiries
-- ⚡ 30+ RESTful APIs with **40% lower data latency** and **25% faster queries**
-- 🧠 Running my own AI agent team on [Seira](https://seira.bot): IT, trading research, social media and customer success
-- 🛡️ VPS infrastructure at **99.9% uptime** (Coolify, Docker, server hardening)
+<p>
+  <img src="https://img.shields.io/badge/based_in-Bogor%2C_ID-0284c7?style=flat-square" alt="Based in Bogor, ID" />
+  <img src="https://img.shields.io/badge/focus-AI_Agents_%26_Full--Stack-0ea5e9?style=flat-square" alt="Focus: AI Agents & Full-Stack" />
+  <img src="https://img.shields.io/badge/market-Stocks_%26_Crypto-0369a1?style=flat-square" alt="Market: Stocks & Crypto" />
+  <a href="https://github.com/denisuryadi26?tab=followers">
+    <img src="https://img.shields.io/github/followers/denisuryadi26?label=followers&style=flat-square&color=0ea5e9" alt="GitHub followers" />
+  </a>
+</p>
 
----
+<br />
 
-### 💼 Experience
-- 💻 **Full Stack Web Developer** · PT Toko Pandai Nusantara (Dec 2021 – Present)
-- 🔧 **Freelance Web Developer** (Jan 2023 – Present)
-- 💻 **Full Stack Web Developer** · PT Majapahit Nusantara (Apr 2021 – Dec 2021)
-- 💻 **IT Developer** · PT Bintang Dagang International (Mar 2020 – Mar 2021)
-- 📊 **Data Analyst** · PT Indosat Tbk (2017 – 2019)
+### Ventures
 
-🎓 Bachelor of Computer Science, Pakuan University, Bogor
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ventures-dark.svg" />
+    <img src="assets/ventures-light.svg" alt="Pojok Developer, Ritelmologi, and JillyWosy" width="880" />
+  </picture>
+</p>
 
----
+- **[Pojok Developer](https://pojokdeveloper.web.id)** *(Founder)* — Software & AI engineering studio building custom SaaS, REST APIs, and workflow automation for businesses.
+- **[Ritelmologi](https://ritelmologi.id)** *(Founder)* — Indonesian stock analytics platform covering fundamentals, technicals, and bandarmologi insights · [Instagram](https://www.instagram.com/ritelmologi/) · [Threads](https://www.threads.com/@ritelmologi).
+- **[JillyWosy](https://jillywosy.com)** *(Co-Founder)* — AI Agent academy & practical ecosystem teaching how to deploy production AI teams for CS, sales, content, and trading.
 
-### 🤝 Let’s Collaborate On
-- AI agents & chatbot automation (Telegram, WhatsApp)
-- Web app development (frontend/backend)
-- API integrations & custom solutions
-- Creative digital portfolios & landing pages
+<br />
 
----
+### AI Agent Workforce
 
-### 📫 Reach Me
-- ✉️ Email: [deni.w4f@gmail.com](mailto:deni.w4f@gmail.com)
-- 📱 WhatsApp: +62 855-160-7171
-- 🌐 Portfolio: [pojokdeveloper.com](https://pojokdeveloper.com)
-- 📍 Bogor, Indonesia
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg" />
+    <img src="assets/architecture-light.svg" alt="Production Multi-Agent Architecture Pipeline" width="880" />
+  </picture>
+</p>
 
----
+- **Autonomous Operations** — Production multi-agent teams running 24/7 across WhatsApp, Telegram, and Discord for customer support, sales follow-ups, content, and trading monitoring.
+- **Measurable Impact** — Automated up to 80% of routine customer inquiries and reduced user response time by 70% through LLM orchestration (Claude, Gemini) on Hermes & OpenClaw.
+- **High-Throughput APIs** — Engineered 30+ RESTful APIs with 40% lower data latency and 25% faster database queries.
+- **Self-Hosted Infrastructure** — Hardened Linux VPS fleet with Docker, Nginx, Coolify, and automated CI/CD maintaining 99.9% uptime.
+
+<br />
+
+### What I Build
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Multi-Agent AI Systems</strong><br />
+      Designing autonomous LLM agents (Hermes, OpenClaw, Claude, Gemini) connected to MCP tools, databases, WhatsApp, and Telegram.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Full-Stack Web &amp; SaaS</strong><br />
+      End-to-end web products with Next.js, React, TypeScript, Laravel, and PostgreSQL — from payment gateways to admin analytics.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Market &amp; Trading Intelligence</strong><br />
+      Stock screeners, broker-summary pipelines, and live MT5/market telemetry powering Ritelmologi and automated trading agents.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Infrastructure &amp; DevOps</strong><br />
+      Containerized deployments, reverse proxies, cron automation, monitoring, and zero-downtime release pipelines on Ubuntu VPS.
+    </td>
+  </tr>
+</table>
+
+<br />
+
+### Tools & Stack
+
+`TypeScript` `JavaScript` `Next.js` `React` `Vue.js` `Node.js` `Python` `PHP` `Laravel` `Go` `PostgreSQL` `MySQL` `SQLite` `Docker` `Nginx` `Coolify` `Ubuntu` `Hermes` `OpenClaw` `Claude` `Gemini` `n8n` `MCP` `WhatsApp API` `Telegram Bot API` `GitHub Actions`
+
+<br />
+
+### Experience
+
+- **Full Stack Web Developer** · PT Toko Pandai Nusantara *(Dec 2021 – Present)*
+- **Freelance Web & AI Developer** · Pojok Developer *(Jan 2023 – Present)*
+- **Full Stack Web Developer** · PT Majapahit Nusantara *(Apr 2021 – Dec 2021)*
+- **IT Developer** · PT Bintang Dagang International *(Mar 2020 – Mar 2021)*
+- **Data Analyst** · PT Indosat Tbk *(2017 – 2019)*
+
+*Education:* Bachelor of Computer Science, Pakuan University, Bogor.
+
+<br />
+
+### GitHub Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-jet-theta-70.vercel.app/api?username=denisuryadi26&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&icon_color=0ea5e9&text_color=cbd5e1&ring_color=38bdf8&border_radius=10" />
+    <img height="170" src="https://github-readme-stats-jet-theta-70.vercel.app/api?username=denisuryadi26&show_icons=true&include_all_commits=true&count_private=true&bg_color=ffffff&border_color=e2e8f0&title_color=0284c7&icon_color=0ea5e9&text_color=334155&ring_color=0284c7&border_radius=10" alt="Deni Suryadi's GitHub stats" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-jet-theta-70.vercel.app/api/top-langs?username=denisuryadi26&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide=html,css,scss,less,hack&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&text_color=cbd5e1&border_radius=10" />
+    <img height="170" src="https://github-readme-stats-jet-theta-70.vercel.app/api/top-langs?username=denisuryadi26&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide=html,css,scss,less,hack&bg_color=ffffff&border_color=e2e8f0&title_color=0284c7&text_color=334155&border_radius=10" alt="Most Used Languages" />
+  </picture>
+</p>
+
+<br />
+
+### Let's Talk
+
+Open for collaborations around **AI agent systems**, **full-stack SaaS**, **stock/market data tooling**, and **technical partnerships**.
+
+- **Web:** [pojokdeveloper.web.id](https://pojokdeveloper.web.id) · [ritelmologi.id](https://ritelmologi.id) · [jillywosy.com](https://jillywosy.com)
+- **Email:** [deni.w4f@gmail.com](mailto:deni.w4f@gmail.com)
+- **WhatsApp:** [+62 855-160-7171](https://wa.me/628551607171)
+- **Social:** [LinkedIn](https://www.linkedin.com/in/denisuryadi26/) · [Threads @denisuryadi26](https://www.threads.com/@denisuryadi26)
+- **Ritelmologi:** [Instagram @ritelmologi](https://www.instagram.com/ritelmologi/) · [Threads @ritelmologi](https://www.threads.com/@ritelmologi)
