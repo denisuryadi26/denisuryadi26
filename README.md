@@ -19,7 +19,7 @@ Full-Stack Web Developer & AI Agent Architect based in Bogor, Indonesia.
   </tr>
   <tr>
     <td><strong>Co-Founder</strong></td>
-    <td><a href="https://jillywosy.com">jillywosy.com</a> <em>(Kelas AI Agent)</em></td>
+    <td><a href="https://aiagent.jillywosy.com">aiagent.jillywosy.com</a> <em>(Kelas AI Agent)</em></td>
   </tr>
   <tr>
     <td><strong>Day Role</strong></td>
@@ -30,7 +30,7 @@ Full-Stack Web Developer & AI Agent Architect based in Bogor, Indonesia.
 <p>
   <a href="https://pojokdeveloper.web.id">pojokdeveloper.web.id</a> ·
   <a href="https://ritelmologi.id">ritelmologi.id</a> ·
-  <a href="https://jillywosy.com">jillywosy.com</a> ·
+  <a href="https://aiagent.jillywosy.com">aiagent.jillywosy.com</a> ·
   <a href="https://www.linkedin.com/in/denisuryadi26/">LinkedIn</a> ·
   <a href="https://www.threads.com/@denisuryadi26">Threads</a> ·
   <a href="https://www.instagram.com/ritelmologi/">IG Ritelmologi</a> ·
@@ -59,7 +59,7 @@ Full-Stack Web Developer & AI Agent Architect based in Bogor, Indonesia.
 
 - **[Pojok Developer](https://pojokdeveloper.web.id)** *(Founder)* — Software & AI engineering studio building custom SaaS, REST APIs, and workflow automation for businesses.
 - **[Ritelmologi](https://ritelmologi.id)** *(Founder)* — Indonesian stock analytics platform covering fundamentals, technicals, and bandarmologi insights · [Instagram](https://www.instagram.com/ritelmologi/) · [Threads](https://www.threads.com/@ritelmologi).
-- **[JillyWosy](https://jillywosy.com)** *(Co-Founder)* — AI Agent academy & practical ecosystem teaching how to deploy production AI teams for CS, sales, content, and trading.
+- **[JillyWosy](https://aiagent.jillywosy.com)** *(Co-Founder)* — AI Agent academy & practical ecosystem teaching how to deploy production AI teams for CS, sales, content, and trading.
 
 <br />
 
@@ -143,7 +143,7 @@ Full-Stack Web Developer & AI Agent Architect based in Bogor, Indonesia.
 
 Open for collaborations around **AI agent systems**, **full-stack SaaS**, **stock/market data tooling**, and **technical partnerships**.
 
-- **Web:** [pojokdeveloper.web.id](https://pojokdeveloper.web.id) · [ritelmologi.id](https://ritelmologi.id) · [jillywosy.com](https://jillywosy.com)
+- **Web:** [pojokdeveloper.web.id](https://pojokdeveloper.web.id) · [ritelmologi.id](https://ritelmologi.id) · [aiagent.jillywosy.com](https://aiagent.jillywosy.com)
 - **Email:** [deni.w4f@gmail.com](mailto:deni.w4f@gmail.com)
 - **WhatsApp:** [+62 855-160-7171](https://wa.me/628551607171)
 - **Social:** [LinkedIn](https://www.linkedin.com/in/denisuryadi26/) · [Threads @denisuryadi26](https://www.threads.com/@denisuryadi26)
