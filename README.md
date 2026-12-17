@@ -2,7 +2,7 @@
   <a href="https://pojokdeveloper.web.id/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-      <img src="assets/hero-light.svg" alt="Deni Suryadi — Full-Stack Engineer & AI Agent Architect" width="880" />
+      <img src="assets/hero-light.svg" alt="Deni Suryadi — Full-Stack Engineer & AI Agent Architect" width="100%" />
     </picture>
   </a>
 </p>
@@ -53,7 +53,7 @@ Full-Stack Web Developer & AI Agent Architect based in Bogor, Indonesia.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/ventures-dark.svg" />
-    <img src="assets/ventures-light.svg" alt="Pojok Developer, Ritelmologi, and JillyWosy" width="880" />
+    <img src="assets/ventures-light.svg" alt="Pojok Developer, Ritelmologi, and JillyWosy" width="100%" />
   </picture>
 </p>
 
@@ -68,7 +68,7 @@ Full-Stack Web Developer & AI Agent Architect based in Bogor, Indonesia.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg" />
-    <img src="assets/architecture-light.svg" alt="Production Multi-Agent Architecture Pipeline" width="880" />
+    <img src="assets/architecture-light.svg" alt="Production Multi-Agent Architecture Pipeline" width="100%" />
   </picture>
 </p>
 
@@ -128,13 +128,12 @@ Full-Stack Web Developer & AI Agent Architect based in Bogor, Indonesia.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-jet-theta-70.vercel.app/api?username=denisuryadi26&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&icon_color=0ea5e9&text_color=cbd5e1&ring_color=38bdf8&border_radius=10" />
-    <img height="170" src="https://github-readme-stats-jet-theta-70.vercel.app/api?username=denisuryadi26&show_icons=true&include_all_commits=true&count_private=true&bg_color=ffffff&border_color=e2e8f0&title_color=0284c7&icon_color=0ea5e9&text_color=334155&ring_color=0284c7&border_radius=10" alt="Deni Suryadi's GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-jet-theta-70.vercel.app/api?username=denisuryadi26&show_icons=true&include_all_commits=true&count_private=true&card_width=437&line_height=24&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&icon_color=0ea5e9&text_color=cbd5e1&ring_color=38bdf8&border_radius=10" />
+    <img width="49%" src="https://github-readme-stats-jet-theta-70.vercel.app/api?username=denisuryadi26&show_icons=true&include_all_commits=true&count_private=true&card_width=437&line_height=24&bg_color=ffffff&border_color=e2e8f0&title_color=0284c7&icon_color=0ea5e9&text_color=334155&ring_color=0284c7&border_radius=10" alt="Deni Suryadi's GitHub stats" />
   </picture>
-  &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-jet-theta-70.vercel.app/api/top-langs?username=denisuryadi26&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide=html,css,scss,less,hack&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&text_color=cbd5e1&border_radius=10" />
-    <img height="170" src="https://github-readme-stats-jet-theta-70.vercel.app/api/top-langs?username=denisuryadi26&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide=html,css,scss,less,hack&bg_color=ffffff&border_color=e2e8f0&title_color=0284c7&text_color=334155&border_radius=10" alt="Most Used Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-jet-theta-70.vercel.app/api/top-langs?username=denisuryadi26&layout=compact&card_width=437&langs_count=8&size_weight=0.5&count_weight=0.5&hide=html,css,scss,less,hack,batchfile&bg_color=0d1117&border_color=1e293b&title_color=38bdf8&text_color=cbd5e1&border_radius=10" />
+    <img width="49%" src="https://github-readme-stats-jet-theta-70.vercel.app/api/top-langs?username=denisuryadi26&layout=compact&card_width=437&langs_count=8&size_weight=0.5&count_weight=0.5&hide=html,css,scss,less,hack,batchfile&bg_color=ffffff&border_color=e2e8f0&title_color=0284c7&text_color=334155&border_radius=10" alt="Most Used Languages" />
   </picture>
 </p>
 
