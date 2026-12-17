@@ -25,7 +25,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" width="42" alt="postgresql logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" width="42" alt="docker logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="30" width="42" alt="nginx logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" height="30" width="42" alt="ubuntu logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" height="30" width="42" alt="ubuntu logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" width="42" alt="git logo"  />
 </div>
 
@@ -52,7 +52,7 @@ I’m an adaptive **Full Stack Web Developer** with **5+ years** of experience a
 
 - 🔥 **Frontend:** React.js, Next.js, Vue.js, HTML, CSS, Bootstrap
 - 💾 **Backend:** Node.js, Express.js, PHP (Laravel, CodeIgniter), Python, Go
-- 🤖 **AI & Agents:** OpenClaw, Hermes, n8n, LLM APIs (Claude, Gemini), Multi-Agent Orchestration
+- 🤖 **AI & Agents:** [Seira](https://seira.bot), OpenClaw, Hermes, n8n, LLM APIs (Claude, Gemini), Multi-Agent Orchestration
 - 💬 **Bots & Automation:** Telegram Bot API, WhatsApp Bot, Cron Automation, Railway
 - 🗄️ **Databases:** MySQL, PostgreSQL, SQLite, Oracle
 - ⚙️ **DevOps:** Docker, Coolify, VPS Management (Ubuntu), Nginx, SSH, Git
@@ -63,6 +63,7 @@ I’m an adaptive **Full Stack Web Developer** with **5+ years** of experience a
 - 🤖 Built production multi-agent AI systems that **cut user response time by 70%**
 - 💬 Telegram & WhatsApp bots automating **up to 80%** of routine customer inquiries
 - ⚡ 30+ RESTful APIs with **40% lower data latency** and **25% faster queries**
+- 🧠 Running my own AI agent team on [Seira](https://seira.bot): IT, trading research, social media and customer success
 - 🛡️ VPS infrastructure at **99.9% uptime** (Coolify, Docker, server hardening)
 
 ---
