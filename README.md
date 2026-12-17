@@ -72,6 +72,6 @@ I’m a **Full Stack Web Developer** passionate about building modern, interacti
 
 - ✉️ Email: [deni.w4f@gmail.com](mailto:deni.w4f@gmail.com)
 - 📱 WhatsApp: +62 855-160-7171
-- 🌐 Portfolio: [anekaproject.com](https://anekaproject.com)
+- 🌐 Portfolio: [pojokdeveloper.com](https://pojokdeveloper.com)
 
 ---
